@@ -1,0 +1,36 @@
+npm init -y
+
+npm i webpack webpack-cli webpack-dev-server --save-dev 
+npm i react react-dom
+npm i style-loader css-loader --save-dev
+npm i react-bootstrap bootstrap
+
+// babel preset env SE UTILIZA PARA BAJAR LA VERSION DE ECMASCRIPT 6 A LA VERSION 5
+// babel preset react PARA LA TRANSFORMACION JSX
+npm i @babel/core babel‐loader @babel/preset‐env @babel/preset‐react ‐‐save‐dev
+npm i react-router-dom
+npm i axios
+
+npm i html-webpack-plugin
+
+  "scripts": {
+    "build": "webpack",
+    "start": "webpack serve --mode development"
+  }
+
+//Se utilisa para las alertas <----
+  npm install sweetalert2   
+//Para copiar imagenes 
+npm install --save-dev copy-webpack-plugin
+
+//Para arrancar el proyecto front end se puede usar el comando 
+npm start
+ --De esta manera el proyecto arranca sin necesidad de estar copiando a netbeans (Solo frontend)
+ --Los cambios echos se veran reflejados automaticamente cuando se guarden, se ven directamente en el navegador.
+ --el puerto es localhost: 3000 //Este es un puerto de prueba, despues cambiar al 8080
+ --Para detener el proceso, desde terminal precionar ctr + c
+
+ //para que el transpilador copie por default las imagenes y no hacerlo manualmente
+ //Agregar la siguiente linea a new CopyWebpackPlugin
+        {from: 'public/imagenes/nombreImagen.png', to: 'nombreImagen.png' }
+        
